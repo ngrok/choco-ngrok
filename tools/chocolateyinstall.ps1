@@ -3,14 +3,14 @@ $packageArgs = @{
   packageName   = 'ngrok'
   unzipLocation = $toolsDir
   fileType      = 'exe'
-  url           = 'https://bin.ngrok.com/a/cJxRdJFWsCF/ngrok-v3-3.39.16-windows-386.zip'
-  url64bit      = 'https://bin.ngrok.com/a/5k3NJ8XX4kD/ngrok-v3-3.39.16-windows-amd64.zip'
+  url           = 'https://bin.ngrok.com/a/fS53rtEVcub/ngrok-v3-3.39.17-windows-386.zip'
+  url64bit      = 'https://bin.ngrok.com/a/bUMDy4i8irm/ngrok-v3-3.39.17-windows-amd64.zip'
 
   softwareName  = 'ngrok'
 
-  checksum      = '795f969c0ba188de7da8b09531f046a74fcb5405bf81f5836095fcbc8ae0b0d9'
+  checksum      = '7a30b507f3e04b8f86a0cb6924831d2a4c66b4ae6de25624fe397928ea538b6e'
   checksumType  = 'sha256'
-  checksum64    = '7e052306819823e3412099d5250ac43f07c2caf5059b7416c9884528f6468834'
+  checksum64    = 'b0d75fede4c1fa52bfe0b258b7d86ed0a950d3579f5f4bc9d920fee7a6cb0ff7'
   checksumType64= 'sha256'
 
   validExitCodes= @(0)
